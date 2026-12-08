@@ -8,8 +8,9 @@ APAN5560 Generative AI assignments, organized by assignment.
 | [assignment2](assignment2/) | CNN architecture, CIFAR-10 training, image classification API, tests, and measured results |
 | [assignment3](assignment3/) | MNIST GAN, trained generator, image generation API, and Docker setup |
 | [assignment4](assignment4/) | CIFAR-10 energy and diffusion models, API, checkpoints, and training results |
+| [assignment5](assignment5/) | GPT-2 reinforcement learning post-training, adapter, and evaluation results |
 
-Each folder is a complete project with its own README, dependencies and Dockerfile. Assignment 2 builds on Assignment 1 and includes its text endpoints.
+Each assignment folder has its own README and dependencies. The API assignments include Dockerfiles. Assignment 2 builds on Assignment 1 and includes its text endpoints.
 
 ## Run Assignment 1
 

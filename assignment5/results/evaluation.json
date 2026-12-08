@@ -1,0 +1,1037 @@
+{
+  "starting_checkpoint": "Module 9 GPT-2 fine-tuned on Nectar",
+  "train_questions": 16,
+  "held_out_questions": 8,
+  "train_seed": 42,
+  "eval_seed": 2026,
+  "group_size": 6,
+  "learning_rate": 0.0006,
+  "kl_coefficient": 0.05,
+  "max_new_tokens": 24,
+  "temperature": 0.85,
+  "trainable_parameters": 811008,
+  "before": {
+    "summary": {
+      "completions": 32,
+      "format_ok": 0.40625,
+      "mentions_reference": 0.71875,
+      "reward": 3.78125,
+      "format_and_reference": 0.3125
+    },
+    "samples": [
+      {
+        "question": "What is the capital of Germany?",
+        "context": "Berlin is the capital of Germany.",
+        "expected": [
+          "Berlin"
+        ],
+        "completion": "The answer is Berlin.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Germany?",
+        "context": "Berlin is the capital of Germany.",
+        "expected": [
+          "Berlin"
+        ],
+        "completion": "Govt. of the state of North Rhine-Westphalia.",
+        "format_ok": false,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "What is the capital of Germany?",
+        "context": "Berlin is the capital of Germany.",
+        "expected": [
+          "Berlin"
+        ],
+        "completion": "The answer is Berlin.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Germany?",
+        "context": "Berlin is the capital of Germany.",
+        "expected": [
+          "Berlin"
+        ],
+        "completion": "Scandinavia, Sweden, and Denmark are major European countries.",
+        "format_ok": false,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "Which planet is best known for its rings?",
+        "context": "Saturn is best known for its rings.",
+        "expected": [
+          "Saturn"
+        ],
+        "completion": "The moons are located in the east, the northern hemisphere, and the northwest. This can be due to the fact that",
+        "format_ok": false,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "Which planet is best known for its rings?",
+        "context": "Saturn is best known for its rings.",
+        "expected": [
+          "Saturn"
+        ],
+        "completion": "Pluto and Saturn are renowned for their rings.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "Which planet is best known for its rings?",
+        "context": "Saturn is best known for its rings.",
+        "expected": [
+          "Saturn"
+        ],
+        "completion": "The answer is Jupiter.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "Which planet is best known for its rings?",
+        "context": "Saturn is best known for its rings.",
+        "expected": [
+          "Saturn"
+        ],
+        "completion": "The answer is Pluto.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "Which ocean lies between North America and Europe?",
+        "context": "The Atlantic Ocean lies between North America and Europe.",
+        "expected": [
+          "Atlantic"
+        ],
+        "completion": "Let's look at a map of the Atlantic Ocean as a metaphor for Europe. Depending on where you interpret the word,",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 3
+      },
+      {
+        "question": "Which ocean lies between North America and Europe?",
+        "context": "The Atlantic Ocean lies between North America and Europe.",
+        "expected": [
+          "Atlantic"
+        ],
+        "completion": "The Atlantic Ocean lies between the American Northeast and Canadian Canada.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "Which ocean lies between North America and Europe?",
+        "context": "The Atlantic Ocean lies between North America and Europe.",
+        "expected": [
+          "Atlantic"
+        ],
+        "completion": "The Pacific Ocean lies between South America and South America.",
+        "format_ok": false,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "Which ocean lies between North America and Europe?",
+        "context": "The Atlantic Ocean lies between North America and Europe.",
+        "expected": [
+          "Atlantic"
+        ],
+        "completion": "The Pacific Ocean is water-dependent.",
+        "format_ok": false,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "context": "Athens is the capital of Greece.",
+        "expected": [
+          "Athens"
+        ],
+        "completion": "Athens is the capital of Greece.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "context": "Athens is the capital of Greece.",
+        "expected": [
+          "Athens"
+        ],
+        "completion": "Athens is the capital of Greece.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "context": "Athens is the capital of Greece.",
+        "expected": [
+          "Athens"
+        ],
+        "completion": "The answer is Athens.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "context": "Athens is the capital of Greece.",
+        "expected": [
+          "Athens"
+        ],
+        "completion": "Athens is the capital of Macedonia.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "How many sides does a triangle have?",
+        "context": "A triangle has three sides.",
+        "expected": [
+          "three",
+          "3"
+        ],
+        "completion": "There are three sides to a triangle, including the tip. Here is the question.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "How many sides does a triangle have?",
+        "context": "A triangle has three sides.",
+        "expected": [
+          "three",
+          "3"
+        ],
+        "completion": "The answer is five.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "How many sides does a triangle have?",
+        "context": "A triangle has three sides.",
+        "expected": [
+          "three",
+          "3"
+        ],
+        "completion": "The answer is a triangle with three sides.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "How many sides does a triangle have?",
+        "context": "A triangle has three sides.",
+        "expected": [
+          "three",
+          "3"
+        ],
+        "completion": "It's approximately 7's.",
+        "format_ok": false,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "What is the natural satellite of Earth called?",
+        "context": "The Moon is Earth's natural satellite.",
+        "expected": [
+          "Moon"
+        ],
+        "completion": "The moon is a space satellite.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "What is the natural satellite of Earth called?",
+        "context": "The Moon is Earth's natural satellite.",
+        "expected": [
+          "Moon"
+        ],
+        "completion": "The Moon is a \"human satellite\", in Norwegian.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "What is the natural satellite of Earth called?",
+        "context": "The Moon is Earth's natural satellite.",
+        "expected": [
+          "Moon"
+        ],
+        "completion": "The Earth-Moon system is the structure of the moon known as the Moon.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "What is the natural satellite of Earth called?",
+        "context": "The Moon is Earth's natural satellite.",
+        "expected": [
+          "Moon"
+        ],
+        "completion": "The moon is the surface of the Earth and is the center of gravity for the Moon.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "What is the capital of Portugal?",
+        "context": "Lisbon is the capital of Portugal.",
+        "expected": [
+          "Lisbon"
+        ],
+        "completion": "Lisbon is the capital of Portugal.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "What is the capital of Portugal?",
+        "context": "Lisbon is the capital of Portugal.",
+        "expected": [
+          "Lisbon"
+        ],
+        "completion": "Lisbon is the capital of Portugal.",
+        "format_ok": false,
+        "mentions_reference": true,
+        "reward": 4
+      },
+      {
+        "question": "What is the capital of Portugal?",
+        "context": "Lisbon is the capital of Portugal.",
+        "expected": [
+          "Lisbon"
+        ],
+        "completion": "The answer is Lisbon.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Portugal?",
+        "context": "Lisbon is the capital of Portugal.",
+        "expected": [
+          "Lisbon"
+        ],
+        "completion": "The answer is Lisbon.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of the United Kingdom?",
+        "context": "London is the capital of the United Kingdom.",
+        "expected": [
+          "London"
+        ],
+        "completion": "The answer is London.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of the United Kingdom?",
+        "context": "London is the capital of the United Kingdom.",
+        "expected": [
+          "London"
+        ],
+        "completion": "The answer is London.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of the United Kingdom?",
+        "context": "London is the capital of the United Kingdom.",
+        "expected": [
+          "London"
+        ],
+        "completion": "The answer is London.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of the United Kingdom?",
+        "context": "London is the capital of the United Kingdom.",
+        "expected": [
+          "London"
+        ],
+        "completion": "The answer is London.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      }
+    ]
+  },
+  "after": {
+    "summary": {
+      "completions": 32,
+      "format_ok": 1.0,
+      "mentions_reference": 0.8125,
+      "reward": 5.6875,
+      "format_and_reference": 0.8125
+    },
+    "samples": [
+      {
+        "question": "What is the capital of Germany?",
+        "context": "Berlin is the capital of Germany.",
+        "expected": [
+          "Berlin"
+        ],
+        "completion": "The answer is Berlin.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Germany?",
+        "context": "Berlin is the capital of Germany.",
+        "expected": [
+          "Berlin"
+        ],
+        "completion": "The answer is Berlin.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Germany?",
+        "context": "Berlin is the capital of Germany.",
+        "expected": [
+          "Berlin"
+        ],
+        "completion": "The answer is Berlin.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Germany?",
+        "context": "Berlin is the capital of Germany.",
+        "expected": [
+          "Berlin"
+        ],
+        "completion": "The answer is Berlin.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "Which planet is best known for its rings?",
+        "context": "Saturn is best known for its rings.",
+        "expected": [
+          "Saturn"
+        ],
+        "completion": "The answer is Saturn.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "Which planet is best known for its rings?",
+        "context": "Saturn is best known for its rings.",
+        "expected": [
+          "Saturn"
+        ],
+        "completion": "The answer is Saturn.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "Which planet is best known for its rings?",
+        "context": "Saturn is best known for its rings.",
+        "expected": [
+          "Saturn"
+        ],
+        "completion": "The answer is Saturn.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "Which planet is best known for its rings?",
+        "context": "Saturn is best known for its rings.",
+        "expected": [
+          "Saturn"
+        ],
+        "completion": "The answer is Saturn.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "Which ocean lies between North America and Europe?",
+        "context": "The Atlantic Ocean lies between North America and Europe.",
+        "expected": [
+          "Atlantic"
+        ],
+        "completion": "The answer is the Atlantic Ocean.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "Which ocean lies between North America and Europe?",
+        "context": "The Atlantic Ocean lies between North America and Europe.",
+        "expected": [
+          "Atlantic"
+        ],
+        "completion": "The answer is the Atlantic Ocean between the Pacific Ocean and the Southern Ocean.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "Which ocean lies between North America and Europe?",
+        "context": "The Atlantic Ocean lies between North America and Europe.",
+        "expected": [
+          "Atlantic"
+        ],
+        "completion": "The answer is the Atlantic Ocean.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "Which ocean lies between North America and Europe?",
+        "context": "The Atlantic Ocean lies between North America and Europe.",
+        "expected": [
+          "Atlantic"
+        ],
+        "completion": "The answer is the Atlantic Ocean.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "context": "Athens is the capital of Greece.",
+        "expected": [
+          "Athens"
+        ],
+        "completion": "The answer is Greece.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "context": "Athens is the capital of Greece.",
+        "expected": [
+          "Athens"
+        ],
+        "completion": "The answer is Athens.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "context": "Athens is the capital of Greece.",
+        "expected": [
+          "Athens"
+        ],
+        "completion": "The answer is Athens.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Greece?",
+        "context": "Athens is the capital of Greece.",
+        "expected": [
+          "Athens"
+        ],
+        "completion": "The answer is Athens.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "How many sides does a triangle have?",
+        "context": "A triangle has three sides.",
+        "expected": [
+          "three",
+          "3"
+        ],
+        "completion": "The answer is five.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "How many sides does a triangle have?",
+        "context": "A triangle has three sides.",
+        "expected": [
+          "three",
+          "3"
+        ],
+        "completion": "The answer is three.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "How many sides does a triangle have?",
+        "context": "A triangle has three sides.",
+        "expected": [
+          "three",
+          "3"
+        ],
+        "completion": "The answer is 20.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "How many sides does a triangle have?",
+        "context": "A triangle has three sides.",
+        "expected": [
+          "three",
+          "3"
+        ],
+        "completion": "The answer is eight.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "What is the natural satellite of Earth called?",
+        "context": "The Moon is Earth's natural satellite.",
+        "expected": [
+          "Moon"
+        ],
+        "completion": "The answer is Earth.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "What is the natural satellite of Earth called?",
+        "context": "The Moon is Earth's natural satellite.",
+        "expected": [
+          "Moon"
+        ],
+        "completion": "The answer is Earth.",
+        "format_ok": true,
+        "mentions_reference": false,
+        "reward": 0
+      },
+      {
+        "question": "What is the natural satellite of Earth called?",
+        "context": "The Moon is Earth's natural satellite.",
+        "expected": [
+          "Moon"
+        ],
+        "completion": "The answer is the Moon.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the natural satellite of Earth called?",
+        "context": "The Moon is Earth's natural satellite.",
+        "expected": [
+          "Moon"
+        ],
+        "completion": "The answer is the Moon.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Portugal?",
+        "context": "Lisbon is the capital of Portugal.",
+        "expected": [
+          "Lisbon"
+        ],
+        "completion": "The answer is Lisbon.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Portugal?",
+        "context": "Lisbon is the capital of Portugal.",
+        "expected": [
+          "Lisbon"
+        ],
+        "completion": "The answer is Lisbon.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Portugal?",
+        "context": "Lisbon is the capital of Portugal.",
+        "expected": [
+          "Lisbon"
+        ],
+        "completion": "The answer is Lisbon.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of Portugal?",
+        "context": "Lisbon is the capital of Portugal.",
+        "expected": [
+          "Lisbon"
+        ],
+        "completion": "The answer is Lisbon.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of the United Kingdom?",
+        "context": "London is the capital of the United Kingdom.",
+        "expected": [
+          "London"
+        ],
+        "completion": "The answer is London.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of the United Kingdom?",
+        "context": "London is the capital of the United Kingdom.",
+        "expected": [
+          "London"
+        ],
+        "completion": "The answer is London.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of the United Kingdom?",
+        "context": "London is the capital of the United Kingdom.",
+        "expected": [
+          "London"
+        ],
+        "completion": "The answer is London.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      },
+      {
+        "question": "What is the capital of the United Kingdom?",
+        "context": "London is the capital of the United Kingdom.",
+        "expected": [
+          "London"
+        ],
+        "completion": "The answer is London.",
+        "format_ok": true,
+        "mentions_reference": true,
+        "reward": 7
+      }
+    ]
+  },
+  "history": [
+    {
+      "step": 1,
+      "mean_reward": 4.333333492279053,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 2,
+      "mean_reward": 1.8333333730697632,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 3,
+      "mean_reward": 1.8333333730697632,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 4,
+      "mean_reward": 3.0,
+      "format_rate": 0.5,
+      "updated": true
+    },
+    {
+      "step": 5,
+      "mean_reward": 1.1666666269302368,
+      "format_rate": 0.0,
+      "updated": true
+    },
+    {
+      "step": 6,
+      "mean_reward": 3.8333332538604736,
+      "format_rate": 0.3333333333333333,
+      "updated": true
+    },
+    {
+      "step": 7,
+      "mean_reward": 1.1666666269302368,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 8,
+      "mean_reward": 3.8333332538604736,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 9,
+      "mean_reward": 0.6666666865348816,
+      "format_rate": 0.0,
+      "updated": true
+    },
+    {
+      "step": 10,
+      "mean_reward": 0.6666666865348816,
+      "format_rate": 0.5,
+      "updated": true
+    },
+    {
+      "step": 11,
+      "mean_reward": 3.6666667461395264,
+      "format_rate": 0.3333333333333333,
+      "updated": true
+    },
+    {
+      "step": 12,
+      "mean_reward": 0.0,
+      "format_rate": 0.0,
+      "updated": false
+    },
+    {
+      "step": 13,
+      "mean_reward": 1.8333333730697632,
+      "format_rate": 0.0,
+      "updated": true
+    },
+    {
+      "step": 14,
+      "mean_reward": 0.6666666865348816,
+      "format_rate": 0.0,
+      "updated": true
+    },
+    {
+      "step": 15,
+      "mean_reward": 4.333333492279053,
+      "format_rate": 0.3333333333333333,
+      "updated": true
+    },
+    {
+      "step": 16,
+      "mean_reward": 3.1666667461395264,
+      "format_rate": 0.0,
+      "updated": true
+    },
+    {
+      "step": 17,
+      "mean_reward": 3.6666667461395264,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 18,
+      "mean_reward": 4.0,
+      "format_rate": 0.0,
+      "updated": false
+    },
+    {
+      "step": 19,
+      "mean_reward": 2.6666667461395264,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 20,
+      "mean_reward": 5.166666507720947,
+      "format_rate": 0.6666666666666666,
+      "updated": true
+    },
+    {
+      "step": 21,
+      "mean_reward": 4.0,
+      "format_rate": 0.3333333333333333,
+      "updated": true
+    },
+    {
+      "step": 22,
+      "mean_reward": 4.0,
+      "format_rate": 0.0,
+      "updated": false
+    },
+    {
+      "step": 23,
+      "mean_reward": 1.3333333730697632,
+      "format_rate": 0.5,
+      "updated": true
+    },
+    {
+      "step": 24,
+      "mean_reward": 7.0,
+      "format_rate": 1.0,
+      "updated": false
+    },
+    {
+      "step": 25,
+      "mean_reward": 1.8333333730697632,
+      "format_rate": 0.3333333333333333,
+      "updated": true
+    },
+    {
+      "step": 26,
+      "mean_reward": 1.8333333730697632,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 27,
+      "mean_reward": 7.0,
+      "format_rate": 1.0,
+      "updated": false
+    },
+    {
+      "step": 28,
+      "mean_reward": 6.5,
+      "format_rate": 0.8333333333333334,
+      "updated": true
+    },
+    {
+      "step": 29,
+      "mean_reward": 2.5,
+      "format_rate": 0.6666666666666666,
+      "updated": true
+    },
+    {
+      "step": 30,
+      "mean_reward": 4.5,
+      "format_rate": 0.16666666666666666,
+      "updated": true
+    },
+    {
+      "step": 31,
+      "mean_reward": 7.0,
+      "format_rate": 1.0,
+      "updated": false
+    },
+    {
+      "step": 32,
+      "mean_reward": 5.833333492279053,
+      "format_rate": 1.0,
+      "updated": true
+    },
+    {
+      "step": 33,
+      "mean_reward": 7.0,
+      "format_rate": 1.0,
+      "updated": false
+    },
+    {
+      "step": 34,
+      "mean_reward": 6.0,
+      "format_rate": 0.6666666666666666,
+      "updated": true
+    },
+    {
+      "step": 35,
+      "mean_reward": 3.6666667461395264,
+      "format_rate": 0.6666666666666666,
+      "updated": true
+    },
+    {
+      "step": 36,
+      "mean_reward": 5.333333492279053,
+      "format_rate": 0.6666666666666666,
+      "updated": true
+    },
+    {
+      "step": 37,
+      "mean_reward": 5.333333492279053,
+      "format_rate": 0.6666666666666666,
+      "updated": true
+    },
+    {
+      "step": 38,
+      "mean_reward": 6.5,
+      "format_rate": 0.8333333333333334,
+      "updated": true
+    },
+    {
+      "step": 39,
+      "mean_reward": 1.8333333730697632,
+      "format_rate": 0.3333333333333333,
+      "updated": true
+    },
+    {
+      "step": 40,
+      "mean_reward": 6.333333492279053,
+      "format_rate": 0.8333333333333334,
+      "updated": true
+    },
+    {
+      "step": 41,
+      "mean_reward": 3.5,
+      "format_rate": 0.8333333333333334,
+      "updated": true
+    },
+    {
+      "step": 42,
+      "mean_reward": 3.0,
+      "format_rate": 0.3333333333333333,
+      "updated": true
+    },
+    {
+      "step": 43,
+      "mean_reward": 7.0,
+      "format_rate": 1.0,
+      "updated": false
+    },
+    {
+      "step": 44,
+      "mean_reward": 1.1666666269302368,
+      "format_rate": 0.8333333333333334,
+      "updated": true
+    },
+    {
+      "step": 45,
+      "mean_reward": 4.166666507720947,
+      "format_rate": 0.8333333333333334,
+      "updated": true
+    },
+    {
+      "step": 46,
+      "mean_reward": 1.8333333730697632,
+      "format_rate": 0.8333333333333334,
+      "updated": true
+    },
+    {
+      "step": 47,
+      "mean_reward": 4.666666507720947,
+      "format_rate": 1.0,
+      "updated": true
+    },
+    {
+      "step": 48,
+      "mean_reward": 7.0,
+      "format_rate": 1.0,
+      "updated": false
+    }
+  ]
+}
