@@ -48,11 +48,22 @@ def grade(text, references):
     }
 
 
+def load_policy(base_dir, adapter_dir=None):
+    tokenizer = AutoTokenizer.from_pretrained(base_dir, local_files_only=True)
+    tokenizer.pad_token = tokenizer.eos_token
+    model = AutoModelForCausalLM.from_pretrained(base_dir, local_files_only=True)
+    if adapter_dir is not None:
+        model = PeftModel.from_pretrained(model, adapter_dir, local_files_only=True)
+    return model.eval(), tokenizer
+
+
 @torch.no_grad()
 def rollouts(model, tokenizer, context, question, count):
     encoded = tokenizer(prompt(context, question), return_tensors="pt").to(model.device)
     input_ids = encoded.input_ids.repeat(count, 1)
     prompt_length = input_ids.shape[1]
+    if prompt_length + MAX_NEW_TOKENS > model.config.max_position_embeddings:
+        raise ValueError("Context and question exceed the GPT-2 token budget.")
     sequences = model.generate(
         input_ids=input_ids,
         attention_mask=torch.ones_like(input_ids),
@@ -142,11 +153,9 @@ def main():
 
     torch.set_num_threads(4)
     torch.manual_seed(TRAIN_SEED)
-    tokenizer = AutoTokenizer.from_pretrained(args.base, local_files_only=True)
-    tokenizer.pad_token = tokenizer.eos_token
-    base = AutoModelForCausalLM.from_pretrained(args.base, local_files_only=True).eval()
+    base, tokenizer = load_policy(args.base, args.evaluate_adapter)
     if args.evaluate_adapter:
-        model = PeftModel.from_pretrained(base, args.evaluate_adapter).eval()
+        model = base
         if args.question:
             torch.manual_seed(EVAL_SEED)
             _, _, _, texts = rollouts(model, tokenizer, args.context, args.question, args.eval_samples)

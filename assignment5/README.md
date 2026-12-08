@@ -1,5 +1,43 @@
 # Assignment 5
 
+## Run the Docker API
+
+From the `assignment5` directory:
+
+```sh
+docker compose up --build
+```
+
+On the first run, `prepare-base` downloads the pinned public GPT-2 and Nectar snapshots and rebuilds the Module 9 checkpoint on CPU using the same data split and training schedule. It stores the checkpoint in a Docker volume and exits. The API then loads the included Assignment 5 adapter and listens on port 8002. The first run downloads about 1 GB of training assets and takes several minutes. Subsequent runs reuse the checkpoint. For the exact weights used in the held-out comparison below, mount the original checkpoint.
+
+Open the [interactive API docs](http://127.0.0.1:8002/docs), or in a second terminal run:
+
+```sh
+curl --fail-with-body http://127.0.0.1:8002/generate_with_llm \
+  -H 'Content-Type: application/json' \
+  -d '{"context":"Saturn is best known for its rings.","question":"Which planet is best known for its rings?","seed":2026}'
+python3 tests/smoke_api.py
+```
+
+Example response:
+
+```json
+{"generated_text":"The answer is Saturn as a planet.","format_ok":true}
+```
+
+Use `GET /health` to confirm the RL adapter loaded. The endpoint requires the source text and question, uses a 24-token generation budget, and reports whether the generated reply matches the format. A seed makes the sampling repeatable within a deployment. The smoke test checks the loaded adapter, generated output, repeatability, and invalid requests. Use `docker compose down` to stop the services while retaining the checkpoint.
+
+### Use an existing Module 9 checkpoint
+
+If you already have the Module 9 `gpt2-nectar` checkpoint, its directory must contain the full weights and tokenizer. Set `MODULE9_CHECKPOINT` to its absolute path, then run from the assignment directory:
+
+```sh
+docker build -t sps-assignment5 .
+docker run --rm -p 127.0.0.1:8002:80 \
+  --mount "type=bind,source=$MODULE9_CHECKPOINT,target=/models/gpt2-nectar,readonly" \
+  sps-assignment5
+```
+
 ## Post-train GPT-2 to follow a reply format
 
 The starting policy is the GPT-2 checkpoint from the Module 9 activity, fine-tuned on Nectar. The target reply is a single sentence of the form `The answer is <answer>.` Each prompt gives a fact, a question about that fact, and a fixed worked example of the format.

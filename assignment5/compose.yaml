@@ -1,0 +1,25 @@
+services:
+  prepare-base:
+    build:
+      context: .
+      target: prepare
+    environment:
+      HF_HOME: /models/.cache/huggingface
+      MALLOC_ARENA_MAX: "2"
+      MALLOC_TRIM_THRESHOLD_: "131072"
+    volumes:
+      - checkpoint:/models
+  api:
+    build:
+      context: .
+      target: serve
+    depends_on:
+      prepare-base:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:8002:80"
+    volumes:
+      - checkpoint:/models:ro
+
+volumes:
+  checkpoint:

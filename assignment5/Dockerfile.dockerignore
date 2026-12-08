@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!requirements.txt
+!main.py
+!train_rl.py
+!questions.py
+!prepare_base.py
+!results/
+!results/adapter/
+!results/adapter/adapter_config.json
+!results/adapter/adapter_model.safetensors
